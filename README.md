@@ -8,7 +8,7 @@ I'm an amateur endurance athlete who builds the apps I'd like to use. Here are f
 <a href="https://github.com/Arkem001209/Levvl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/levvl-dark.svg"><img src="assets/levvl-light.svg" width="410" alt="Levvl: a fitness RPG where Strava workouts grow your character's level and six stats. React, Express, Supabase."></picture></a>
 <a href="https://github.com/Arkem001209/Slo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slo-dark.svg"><img src="assets/slo-light.svg" width="410" alt="Slo: works out your Zone 2 heart rate band, to keep your easy training properly easy. React Native, FastAPI, Supabase."></picture></a>
 
-Slo has been a while coming. It started in 2024 as [a web page](https://github.com/Arkem001209/DoYourZone2), then became [a Java terminal app](https://github.com/Arkem001209/DoYourZone2Java), and is now a mobile app.
+Slo is the current final evolution to an e=idea I had back in 2024: a tamagotchi style fitness RPG where you upgrade a little sprite character as you did effective zone 2 training. It started as [a Java terminal app](https://github.com/Arkem001209/DoYourZone2Java), and is now a mobile app that I started building using claude.
 
 ## What I build with
 
