@@ -1,6 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="840" alt="Max Arkell. I build apps around sport, travel and a little friendly competition."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="840" alt="Max Arkell. I build apps around sport, travel, sales/marketing and other passion projects as they appear."></picture>
 
-I'm an amateur endurance athlete who builds the apps I'd like to use. Here are four of them.
+I'm an amateur endurance athlete who builds the apps I'd like to use. Here are three of them.
 
 ## Projects
 
